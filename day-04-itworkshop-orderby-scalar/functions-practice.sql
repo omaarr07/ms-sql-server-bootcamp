@@ -20,4 +20,6 @@ SUBSTRING(email,len (email)-4,4) as password
 
 from emp 
 
+select value as skill from string_split('a,b,c,d',',')
+
 
