@@ -20,6 +20,27 @@ SUBSTRING(email,len (email)-4,4) as password
 
 from emp 
 
-select value as skill from string_split('a,b,c,d',',')
+select value as skill from string_split('a,b,c,d',',') 
 
+--cast
 
+select '1'+ 1 
+select cast(1 as varchar(1))+'1a'
+
+select Id,EmpName ,
+cast(Id as varchar (10))+ SUbSTRINg (EmpName,1,4) as empcode 
+from emp
+
+select * from emp
+
+--casting from string to int
+
+select cast ('345' as int)+cast('678'as int)
+
+--floor and ceiling 
+
+Select floor(12.3)
+select floor (-12.3)
+
+select ceiling(11.2)
+select ceiling(-11.2)
