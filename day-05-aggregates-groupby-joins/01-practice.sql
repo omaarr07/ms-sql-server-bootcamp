@@ -22,3 +22,8 @@ select getdate()
 
 select year(getdate())
 
+select DATEDIFF(DAY,'2007/07/13',getdate())
+
+select datediff(month,'2007/07/13',getdate())
+
+select datediff(year,'2007/07/13',getdate())
